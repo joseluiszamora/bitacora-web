@@ -122,7 +122,7 @@ export function FinanceRecordsTable({ records, onEdit, onDelete }: Props) {
                   </span>
                 </td>
                 <td className="max-w-50 px-6 py-4">
-                  <span className="truncate text-sm text-[#334155] dark:text-white">
+                  <span className="text-sm text-[#334155] dark:text-white">
                     {record.description || "—"}
                   </span>
                 </td>
